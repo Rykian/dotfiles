@@ -1,9 +1,9 @@
-alias ls='exa -l --group-directories-first --color=auto --icons --no-permissions --no-user'
-alias ll='exa -lahF --group-directories-first --color=auto --icons'
+alias ls='eza -l --group-directories-first --color=auto --icons --no-permissions --no-user'
+alias ll='eza -lahF --group-directories-first --color=auto --icons'
 
 alias l="/bin/ls -1a"
 alias la="ll -a"
-alias lt="ll -s created"
+# alias lt="ll -s created"
 alias lc="ll -s created"
 alias lu="ll -s accessed"
 alias lx="ll -s Extension"
