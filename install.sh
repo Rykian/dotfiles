@@ -25,7 +25,7 @@ link fish/fish_plugins ~/.config/fish/fish_plugins
 
 # fish_plugins installs the theme from this local checkout of the fork
 if [ ! -d ~/git/theme-bobthefish ]; then
-  git clone -b features/asdf-and-mise-support https://github.com/Rykian/theme-bobthefish ~/git/theme-bobthefish
+  git clone https://github.com/Rykian/theme-bobthefish ~/git/theme-bobthefish
 fi
 
 fish -c 'functions -q fisher
