@@ -1,1 +1,1 @@
-set -gx PATH $PATH $HOME/.krew/bin
+fish_add_path --global --append $HOME/.krew/bin

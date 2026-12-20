@@ -10,7 +10,7 @@ source ~/.orbstack/shell/init2.fish 2>/dev/null || :
 
 # bun
 set --export BUN_INSTALL "$HOME/.bun"
-set --export PATH $BUN_INSTALL/bin $PATH
+fish_add_path --global $BUN_INSTALL/bin
 
 # Added by Antigravity IDE
 fish_add_path $HOME/.antigravity-ide/antigravity-ide/bin
